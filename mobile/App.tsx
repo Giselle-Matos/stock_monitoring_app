@@ -13,6 +13,7 @@ export default function App() {
   useEffect (() => {  setTimeout(() => { setScreen('Login'); }, 3000); 
         }, 
       []);
+      
   switch (screen) { 
     case 'Splash':
       return <SplashScreen />;

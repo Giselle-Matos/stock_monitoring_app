@@ -109,7 +109,6 @@ export function LoginScreen(
             onChangeText={onChangeSenha}
             value={senha}
             secureTextEntry
-            placeholderTextColor={'black'}
             />
                 {mensagemErro !== '' && (
                 <View
